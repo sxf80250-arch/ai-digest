@@ -951,5 +951,50 @@
         "repo":  "piomin/ai-software-factory",
         "date":  "2026-11-28",
         "id":  1463416046
+    },
+    {
+        "repo":  "thedaviddias/Front-End-Checklist",
+        "date":  "2026-11-29",
+        "id":  107111421
+    },
+    {
+        "repo":  "Snailclimb/JavaGuide",
+        "date":  "2026-11-29",
+        "id":  132464395
+    },
+    {
+        "repo":  "mindsdb/mindshub",
+        "date":  "2026-11-29",
+        "id":  143328315
+    },
+    {
+        "repo":  "NirDiamant/agents-towards-production",
+        "date":  "2026-11-29",
+        "id":  1003143578
+    },
+    {
+        "repo":  "Kong/kong",
+        "date":  "2026-11-29",
+        "id":  26783295
+    },
+    {
+        "repo":  "steven2358/awesome-generative-ai",
+        "date":  "2026-11-29",
+        "id":  554771302
+    },
+    {
+        "repo":  "elizaOS/eliza",
+        "date":  "2026-11-29",
+        "id":  826170402
+    },
+    {
+        "repo":  "arc53/DocsGPT",
+        "date":  "2026-11-29",
+        "id":  596516907
+    },
+    {
+        "repo":  "rockbenben/ChatGPT-Shortcut",
+        "date":  "2026-11-29",
+        "id":  606031950
     }
 ]
