@@ -1006,5 +1006,15 @@
         "repo":  "gitroomhq/postiz-app",
         "date":  "2026-11-30",
         "id":  664013991
+    },
+    {
+        "repo":  "phil-haderer/pxc",
+        "date":  "2026-12-02",
+        "id":  1461289442
+    },
+    {
+        "repo":  "KalyanKS-NLP/llm-engineer-toolkit",
+        "date":  "2026-12-02",
+        "id":  945411078
     }
 ]
