@@ -1016,5 +1016,20 @@
         "repo":  "KalyanKS-NLP/llm-engineer-toolkit",
         "date":  "2026-12-02",
         "id":  945411078
+    },
+    {
+        "repo":  "ItzCrazyKns/Vane",
+        "date":  "2026-12-03",
+        "id":  784181462
+    },
+    {
+        "repo":  "garrytan/gstack",
+        "date":  "2026-12-03",
+        "id":  1179264259
+    },
+    {
+        "repo":  "wandb/openui",
+        "date":  "2026-12-03",
+        "id":  773544702
     }
 ]
