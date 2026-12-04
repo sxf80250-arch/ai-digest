@@ -1031,5 +1031,25 @@
         "repo":  "wandb/openui",
         "date":  "2026-12-03",
         "id":  773544702
+    },
+    {
+        "repo":  "PaddlePaddle/PaddleOCR",
+        "date":  "2026-12-04",
+        "id":  262296122
+    },
+    {
+        "repo":  "7wdn/7paws",
+        "date":  "2026-12-04",
+        "id":  1467710114
+    },
+    {
+        "repo":  "langchain4j/langchain4j",
+        "date":  "2026-12-04",
+        "id":  656264456
+    },
+    {
+        "repo":  "Netflix/metaflow",
+        "date":  "2026-12-04",
+        "id":  209120637
     }
 ]
