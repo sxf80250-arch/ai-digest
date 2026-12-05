@@ -1051,5 +1051,25 @@
         "repo":  "Netflix/metaflow",
         "date":  "2026-12-04",
         "id":  209120637
+    },
+    {
+        "repo":  "microsoft/qlib",
+        "date":  "2026-12-05",
+        "id":  287463830
+    },
+    {
+        "repo":  "wzc520pyfm/open-intelligent-ui",
+        "date":  "2026-12-05",
+        "id":  1467276066
+    },
+    {
+        "repo":  "genalyu/office-cursor",
+        "date":  "2026-12-05",
+        "id":  1466213016
+    },
+    {
+        "repo":  "sao-coding/locus",
+        "date":  "2026-12-05",
+        "id":  1460859998
     }
 ]
