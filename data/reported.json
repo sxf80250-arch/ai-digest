@@ -1171,5 +1171,25 @@
         "repo":  "gracelungu/cosprite",
         "date":  "2026-12-11",
         "id":  1476779802
+    },
+    {
+        "repo":  "Horace-Maxwell/factpack",
+        "date":  "2026-12-12",
+        "id":  1478582328
+    },
+    {
+        "repo":  "Michaelzhao9/cms-harness",
+        "date":  "2026-12-12",
+        "id":  1470715112
+    },
+    {
+        "repo":  "Onyxoacolander/ai-image-upscaler",
+        "date":  "2026-12-12",
+        "id":  1484351610
+    },
+    {
+        "repo":  "Ramakm/agentic-ai-from-scratch",
+        "date":  "2026-12-12",
+        "id":  1467625552
     }
 ]
