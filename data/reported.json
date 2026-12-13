@@ -1191,5 +1191,15 @@
         "repo":  "Ramakm/agentic-ai-from-scratch",
         "date":  "2026-12-12",
         "id":  1467625552
+    },
+    {
+        "repo":  "NVIDIA/Megatron-LM",
+        "date":  "2026-12-13",
+        "id":  176982014
+    },
+    {
+        "repo":  "TkgJamuKeliling/opencode-hop",
+        "date":  "2026-12-13",
+        "id":  1463792395
     }
 ]
