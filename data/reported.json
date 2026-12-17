@@ -1226,5 +1226,30 @@
         "repo":  "woodti/noda",
         "date":  "2026-12-16",
         "id":  1485892461
+    },
+    {
+        "repo":  "Gradiated/grad",
+        "date":  "2026-12-17",
+        "id":  1473762585
+    },
+    {
+        "repo":  "datawhalechina/happy-llm",
+        "date":  "2026-12-17",
+        "id":  806854629
+    },
+    {
+        "repo":  "2FastLabs/agent-squad",
+        "date":  "2026-12-17",
+        "id":  832647441
+    },
+    {
+        "repo":  "theoperatorlogs/operator-clipper",
+        "date":  "2026-12-17",
+        "id":  1475505808
+    },
+    {
+        "repo":  "blue-idea/liorui",
+        "date":  "2026-12-17",
+        "id":  1476697816
     }
 ]
