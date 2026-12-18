@@ -1251,5 +1251,20 @@
         "repo":  "blue-idea/liorui",
         "date":  "2026-12-17",
         "id":  1476697816
+    },
+    {
+        "repo":  "mksglu/context-mode",
+        "date":  "2026-12-18",
+        "id":  1164477708
+    },
+    {
+        "repo":  "xuliang2024/lowb",
+        "date":  "2026-12-18",
+        "id":  1499377149
+    },
+    {
+        "repo":  "NVIDIA-NeMo/Guardrails",
+        "date":  "2026-12-18",
+        "id":  629494390
     }
 ]
