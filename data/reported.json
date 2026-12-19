@@ -1266,5 +1266,25 @@
         "repo":  "NVIDIA-NeMo/Guardrails",
         "date":  "2026-12-18",
         "id":  629494390
+    },
+    {
+        "repo":  "khoj-ai/khoj",
+        "date":  "2026-12-19",
+        "id":  396569538
+    },
+    {
+        "repo":  "kyegomez/Open-Neon",
+        "date":  "2026-12-19",
+        "id":  1497272407
+    },
+    {
+        "repo":  "Sasha-xdd/llm-jailbreak-hub",
+        "date":  "2026-12-19",
+        "id":  1490496102
+    },
+    {
+        "repo":  "yaojingang/boss-ai",
+        "date":  "2026-12-19",
+        "id":  1479331697
     }
 ]
