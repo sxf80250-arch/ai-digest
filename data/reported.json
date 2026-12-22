@@ -1341,5 +1341,25 @@
         "repo":  "jaredfreellm/ai-key-checker",
         "date":  "2026-12-21",
         "id":  1500583901
+    },
+    {
+        "repo":  "getcheap-dev/get-cheap-ai",
+        "date":  "2026-12-22",
+        "id":  1496846043
+    },
+    {
+        "repo":  "OskarGroth/ZeroKit",
+        "date":  "2026-12-22",
+        "id":  1502519581
+    },
+    {
+        "repo":  "iamvista/awesome-academic-map-tw",
+        "date":  "2026-12-22",
+        "id":  1481929255
+    },
+    {
+        "repo":  "ftooling/fcode",
+        "date":  "2026-12-22",
+        "id":  1501192033
     }
 ]
