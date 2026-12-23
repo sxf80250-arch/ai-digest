@@ -1361,5 +1361,25 @@
         "repo":  "ftooling/fcode",
         "date":  "2026-12-22",
         "id":  1501192033
+    },
+    {
+        "repo":  "STARMEXXX/rip-gpt-6.3-astra",
+        "date":  "2026-12-23",
+        "id":  1494195749
+    },
+    {
+        "repo":  "bruceyan1028/discovery-one",
+        "date":  "2026-12-23",
+        "id":  1477489484
+    },
+    {
+        "repo":  "aels/redcat",
+        "date":  "2026-12-23",
+        "id":  1479380677
+    },
+    {
+        "repo":  "hawerjamon/ai-character",
+        "date":  "2026-12-23",
+        "id":  1504824878
     }
 ]
