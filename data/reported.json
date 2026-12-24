@@ -1381,5 +1381,20 @@
         "repo":  "hawerjamon/ai-character",
         "date":  "2026-12-23",
         "id":  1504824878
+    },
+    {
+        "repo":  "ammarkassabli/ai-site-cloner",
+        "date":  "2026-12-24",
+        "id":  1478284147
+    },
+    {
+        "repo":  "moveroot7-code/ai-video-editor-api",
+        "date":  "2026-12-24",
+        "id":  1478288287
+    },
+    {
+        "repo":  "B3D-Makers/openfang-auto-clip",
+        "date":  "2026-12-24",
+        "id":  1478305590
     }
 ]
