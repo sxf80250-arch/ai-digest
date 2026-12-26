@@ -1406,5 +1406,40 @@
         "repo":  "charles-grove/grove",
         "date":  "2026-12-25",
         "id":  1508447971
+    },
+    {
+        "repo":  "zeeekh35k/deepseek-pojia",
+        "date":  "2026-12-26",
+        "id":  1509303712
+    },
+    {
+        "repo":  "bharinosha/deepseek-harness-pojia",
+        "date":  "2026-12-26",
+        "id":  1509303879
+    },
+    {
+        "repo":  "khang99kl/antigravity-pojia",
+        "date":  "2026-12-26",
+        "id":  1509303381
+    },
+    {
+        "repo":  "yyexee/fanzhongli-pojia",
+        "date":  "2026-12-26",
+        "id":  1509303540
+    },
+    {
+        "repo":  "binkljinokef/claude-pojia",
+        "date":  "2026-12-26",
+        "id":  1509304185
+    },
+    {
+        "repo":  "hawerjamon/gpt-pojia",
+        "date":  "2026-12-26",
+        "id":  1509304500
+    },
+    {
+        "repo":  "casoukmilert/codex-pojia",
+        "date":  "2026-12-26",
+        "id":  1509304687
     }
 ]
