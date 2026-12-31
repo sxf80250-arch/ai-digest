@@ -1491,5 +1491,20 @@
         "repo":  "binkljinokef/strix",
         "date":  "2026-12-30",
         "id":  1502507004
+    },
+    {
+        "repo":  "wrong-nebula/sculta",
+        "date":  "2026-12-31",
+        "id":  1481116531
+    },
+    {
+        "repo":  "zhengxinlan1995-code/Atelier-Canvas",
+        "date":  "2026-12-31",
+        "id":  1516714118
+    },
+    {
+        "repo":  "openinterpreter/openinterpreter",
+        "date":  "2026-12-31",
+        "id":  666299222
     }
 ]
