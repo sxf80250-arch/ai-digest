@@ -1506,5 +1506,25 @@
         "repo":  "openinterpreter/openinterpreter",
         "date":  "2026-12-31",
         "id":  666299222
+    },
+    {
+        "repo":  "perplexityai/perplexity",
+        "date":  "2027-01-01",
+        "id":  1499789072
+    },
+    {
+        "repo":  "Zipstack/unstract",
+        "date":  "2027-01-01",
+        "id":  761150311
+    },
+    {
+        "repo":  "luern0313/Nibelle-Studio",
+        "date":  "2027-01-01",
+        "id":  1491185573
+    },
+    {
+        "repo":  "yyexee/prompt-injection",
+        "date":  "2027-01-01",
+        "id":  1504824095
     }
 ]
